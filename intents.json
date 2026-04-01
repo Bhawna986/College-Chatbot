@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey"],
+      "responses": ["Hello!", "Hi there!", "Hey! How can I help you?"]
+    },
+    {
+      "tag":"time",
+      "patterns":["time","timming","duration","working hours","timing","timings"],
+      "responses": ["the college is open from 9am till 4pm."]
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye"],
+      "responses": ["Goodbye!", "See you later!","have a nice day"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you"],
+      "responses": ["You're welcome!", "No problem!","do let me know for any other help","mention not"]
+    },
+    {
+      "tag":"ok",
+      "patterns":["ok","yeah","same","okay"],
+      "responses":["yeah","do let me know for any other help"]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+/* General body style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E6E6FA; /* light lavender background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Chat container */
+.chat-container {
+    width: 400px;
+    background-color: #F8F8FF; /* near white lavender */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    padding: 0; /* remove padding to align header nicely */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header */
+.chat-container h2 {
+    text-align: center;
+    color: #9370DB; /* lavender purple */
+    background-color: #D8BFD8; /* lavender background for header */
+    margin: 0;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Chatbox area */
+#chatbox {
+    height: 350px;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #F8F8FF; /* same as container for smooth look */
+}
+
+/* Message bubbles */
+.message {
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 5px 0;
+    max-width: 70%;
+    word-wrap: break-word;
+    font-size: 14px;
+}
+
+/* User messages - lavender purple right */
+.user {
+    background-color: #E6E6FA; /* lavender bubble */
+    align-self: flex-end;
+    border: 1px solid #9370DB; /* dark lavender border */
+}
+
+/* Bot messages - white left */
+.bot {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    align-self: flex-start;
+}
+
+/* Input area */
+.input-container {
+    display: flex;
+    padding: 10px;
+    background-color: #F8F8FF;
+}
+
+#userInput {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    margin-right: 10px;
+}
+
+/* Send button */
+button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: #9370DB; /* lavender purple */
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #7B68EE; /* slightly darker lavender on hover */
+}
